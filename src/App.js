@@ -107,26 +107,49 @@
 
 // export default App
 
+// import { BrowserRouter, Routes, Route, Link } from 'react-router-dom'
+// import './App.css'
+// import Home from './Module2.1/Home'
+// import About from './Module2.1/About'
+// import Contact from './Module2.1/Contact'
+
+// function App() {
+//   return (
+//     <BrowserRouter>
+//       <div className="App">
+//         <nav>
+//           <Link to="/">Home</Link> |{' '}
+//           <Link to="/about">About</Link> |{' '}
+//           <Link to="/contact">Contact</Link>
+//         </nav>
+
+//         <Routes>
+//           <Route path="/" element={<Home />} />
+//           <Route path="/about" element={<About />} />
+//           <Route path="/contact" element={<Contact />} />
+//         </Routes>
+//       </div>
+//     </BrowserRouter>
+//   )
+// }
+
+// export default App
+
 import { BrowserRouter, Routes, Route, Link } from 'react-router-dom'
 import './App.css'
-import Home from './Module2.1/Home'
-import About from './Module2.1/About'
-import Contact from './Module2.1/Contact'
+import StudentDetails from './Module2.2/StudentDetails'
 
 function App() {
   return (
     <BrowserRouter>
       <div className="App">
         <nav>
-          <Link to="/">Home</Link> |{' '}
-          <Link to="/about">About</Link> |{' '}
-          <Link to="/contact">Contact</Link>
+          <Link to="/student/101">Student 101</Link> |{' '}
+          <Link to="/student/102">Student 102</Link>
         </nav>
 
         <Routes>
-          <Route path="/" element={<Home />} />
-          <Route path="/about" element={<About />} />
-          <Route path="/contact" element={<Contact />} />
+          <Route path="/student/:id" element={<StudentDetails />} />
         </Routes>
       </div>
     </BrowserRouter>
